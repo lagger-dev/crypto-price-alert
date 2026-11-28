@@ -1,0 +1,7 @@
+config.json
+alerts.db
+alerts.db-wal
+alerts.db-shm
+__pycache__/
+venv/
+.venv/
